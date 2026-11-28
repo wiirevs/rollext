@@ -25,7 +25,7 @@ The game checks its files when it starts and lists any that are missing or wrong
 
 ## Controls
 
-Hold the Wii Remote upright and lean it left or right to steer. B brakes and A smashes on the side you're steering to; the D-pad's left and right brake that side, 1 and 2 smash left and right, and a flick left or right smashes that side (up, both). - changes the view, + starts. A GameCube controller or a Classic Controller steers with the stick or the D-pad: L and R brake, B and A (ZL and ZR on the Classic) smash, Y changes the view. HOME (Z+Start on the GameCube controller) opens the menu: controls and buttons, sound, display and widescreen, and the game's own settings.
+Hold the Wii Remote pointing at the screen, and lean it left or right to steer as if it is the luge. B brakes and A smashes on the side you're steering to; the D-pad's left and right brake that side, 1 and 2 smash left and right, and a flick left or right smashes that side (up, both). - changes the view, + starts. A GameCube controller or a Classic Controller steers with the stick or the D-pad: L and R brake, B and A (ZL and ZR on the Classic) smash, Y changes the view. HOME (Z+Start on the GameCube controller) opens the menu: controls and buttons, sound, display and widescreen, and the game's own settings.
 
 ## Feedback
 
