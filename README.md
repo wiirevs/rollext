@@ -27,6 +27,10 @@ The game checks its files when it starts and lists any that are missing or wrong
 
 Hold the Wii Remote sideways and roll it to steer: the D-pad brakes and smashes on the left, 2 brakes and 1 smashes on the right. Or choose Upright / Pointer in the menu's controls and point it at the screen like the luge, or Flight Stick and hold it up like one, then lean it left or right to steer. Held either of those ways, B brakes and A smashes on the side you're steering to, the D-pad's left and right brake that side, and 1 and 2 smash left and right. Held either way, a flick left or right smashes that side (up, both), - changes the view and + starts. A GameCube controller or a Classic Controller steers with the stick or the D-pad: L and R brake, B and A (ZL and ZR on the Classic) smash, Y changes the view. HOME (Z+Start on the GameCube controller) opens the menu: controls and buttons, sound, display and widescreen, and the game's own settings.
 
+## Don't redistribute or repackage
+
+Only download WiiRevs releases from this repo's [Releases](../../releases/latest) page or via the [WiiRevs Pit Lane](https://github.com/wiirevs/pitlane) app. The files can't be redistributed or repackaged, so don't share copies, put them in other packs, collections or channel/forwarder injects, or modify the release. We can only help with official releases installed as described above, and a copy from elsewhere may be an old release whose bugs are fixed in the latest release.
+
 ## Feedback
 
 Found a problem or have a question? Use [Issues](../../issues) or [Discussions](../../discussions).
